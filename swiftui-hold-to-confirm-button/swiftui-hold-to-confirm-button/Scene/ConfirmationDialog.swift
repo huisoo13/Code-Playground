@@ -65,6 +65,7 @@ fileprivate struct ConfirmationDialog: View {
             .padding(.top, 10)
             
             VStack(spacing: 10) {
+                /// HoldToConfirmButton 으로 별도 분리해서 사용 가능하도록 수정
                 actionButton()
                 
                 if let cautionText = config.cautionText {
