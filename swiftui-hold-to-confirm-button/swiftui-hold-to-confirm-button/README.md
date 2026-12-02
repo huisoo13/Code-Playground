@@ -6,6 +6,10 @@
 
 iOS 26.6 이상 (Xcode 앱 타깃의 배포 대상)
 
+## 시연 영상
+
+버튼을 일찍 놓아 진행률이 초기화되는 모습과, 다시 길게 눌러 처리·완료 상태를 거쳐 시트가 닫히는 모습을 담았습니다. [시연 영상 보기 (MP4, 12초)](hold-to-confirm-demo.mp4)
+
 ## 구성
 
 - **확인 시트** — `confirmationDialog(config:isPresented:action:)`으로 확인 UI를 표시합니다. `ConfirmationConfig`에서 버튼 문구, 색상, 아이콘, 누르는 시간 등을 설정할 수 있습니다.
