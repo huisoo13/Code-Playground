@@ -2,6 +2,10 @@
 
 UIKit에서 상세 화면 이동과 모달 흐름을 Coordinator로 관리하는 예제입니다.
 
+## 최소 버전
+
+iOS 18.4 이상 (Xcode 앱 타깃의 배포 대상)
+
 ## Coordinator 패턴
 
 화면을 생성하고 다음 목적지로 이동하는 책임을 별도의 Coordinator 객체에 맡기는 패턴입니다. 이 예제에서는 화면이 버튼 입력을 전달하고, `AppCoordinator`와 `ChildCoordinator`가 각각 자신의 화면 흐름을 관리합니다.

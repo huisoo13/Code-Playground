@@ -2,6 +2,10 @@
 
 Apple의 Foundation Models 프레임워크를 사용해 장난감 위시리스트를 생성하고 결과를 받는 대로 화면에 표시하는 SwiftUI 예제입니다.
 
+## 최소 버전
+
+iOS 26.0 이상 (Xcode 앱 타깃의 배포 대상)
+
 ## 구성
 
 - **구조화된 응답** — `@Generable`로 `WishListItem`을 정의하고 `@Guide`로 상품명 필드의 의미를 전달합니다.

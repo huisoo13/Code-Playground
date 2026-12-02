@@ -2,6 +2,10 @@
 
 화면의 특정 요소를 순서대로 강조하고 각 요소의 설명을 팝오버로 표시하는 SwiftUI 온보딩 예제입니다.
 
+## 최소 버전
+
+iOS 27.0 이상 (Xcode 앱 타깃의 배포 대상)
+
 ## 구성
 
 - **강조 대상 등록** — `highlight` 모디파이어에서 뷰의 위치와 크기, 순서, 제목, 설명 및 마스크 모양을 등록합니다.
@@ -10,7 +14,7 @@
 
 ## 실행하기
 
-Xcode에서 `swiftui-spotlight-onboarding.xcodeproj`를 열어 iOS 27 이상을 대상으로 실행하고 `Show View`를 누릅니다.
+Xcode에서 `swiftui-spotlight-onboarding.xcodeproj`를 열어 실행하고 `Show View`를 누릅니다.
 
 ## 주요 파일
 

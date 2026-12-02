@@ -2,6 +2,10 @@
 
 스플래시, 로그인·가입, 메인 화면의 루트 교체와 화면 이동을 Coordinator로 관리하는 SwiftUI 예제입니다.
 
+## 최소 버전
+
+iOS 18.5 이상 (Xcode 앱 타깃의 배포 대상)
+
 ## Coordinator 패턴
 
 화면 이동 요청을 Coordinator가 받아 앱의 화면 흐름을 관리하는 패턴입니다. 이 예제에서는 각 뷰가 `AppCoordinator`에 목적지를 전달하고, 컨테이너가 Coordinator의 상태를 SwiftUI의 내비게이션과 모달에 연결합니다.

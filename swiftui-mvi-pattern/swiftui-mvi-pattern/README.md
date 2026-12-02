@@ -2,6 +2,10 @@
 
 키오스크의 메뉴 선택, 수량 변경, 주문 완료·취소를 단방향 상태 흐름으로 구현한 SwiftUI 예제입니다.
 
+## 최소 버전
+
+iOS 18.5 이상 (Xcode 앱 타깃의 배포 대상)
+
 ## Model–View–Intent 패턴
 
 View가 사용자 입력을 Intent로 표현하고, 상태 처리 로직이 Intent를 받아 Model을 변경하면 View가 그 상태를 다시 표시하는 패턴입니다. 이 예제는 `버튼 입력 → KioskIntent → reduce → KioskState → View 갱신` 순서로 동작합니다.

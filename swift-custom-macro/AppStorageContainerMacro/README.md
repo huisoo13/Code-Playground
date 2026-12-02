@@ -2,6 +2,11 @@
 
 프로퍼티의 기본값과 `AppStorage` 저장 코드를 매크로로 연결하는 Swift Package 예제입니다.
 
+## 최소 버전
+
+- **Swift 도구 버전** 6.2 이상
+- **패키지 배포 대상** macOS 10.15, iOS 13.0, tvOS 13.0, watchOS 6.0, Mac Catalyst 13.0 이상 (`Package.swift` 기준)
+
 ## 구성
 
 - **`@AppStorageContainer`** — 타입과 초기값을 명시한 프로퍼티에서 `StorageFromMacro`, 저장소 프로퍼티와 초기화 코드를 생성합니다. 저장 키는 `<프로퍼티 이름>_app_storage` 형식입니다.
@@ -10,7 +15,7 @@
 
 ## 빌드 상태
 
-Swift 도구 버전은 6.2입니다. 예제 클라이언트에는 `@Observable`과 `didSet`을 함께 사용할 때의 동작을 기록한 `#error`가 있어 현재 상태로는 실행 타깃 빌드가 중단됩니다.
+예제 클라이언트에는 `@Observable`과 `didSet`을 함께 사용할 때의 동작을 기록한 `#error`가 있어 현재 상태로는 실행 타깃 빌드가 중단됩니다.
 
 ## 주요 파일
 

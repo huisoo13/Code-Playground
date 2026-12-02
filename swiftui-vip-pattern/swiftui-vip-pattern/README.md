@@ -2,6 +2,10 @@
 
 1부터 100 사이의 숫자를 맞히는 업다운 게임으로 View, Interactor, Presenter의 연결을 보여주는 SwiftUI 예제입니다.
 
+## 최소 버전
+
+iOS 26.5 이상 (Xcode 앱 타깃의 배포 대상)
+
 ## View–Interactor–Presenter 패턴
 
 View는 사용자 입력과 화면 표시를 맡고, Interactor는 요청을 받아 유스케이스를 처리하며, Presenter는 결과를 화면에 표시할 상태로 변환하는 구조입니다. 이 예제에서는 `View → Interactor → Presenter → View` 흐름을 보여주며, 실제 정답 판정은 Presenter에 들어 있습니다.

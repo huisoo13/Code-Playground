@@ -2,6 +2,10 @@
 
 버튼으로 숫자 변경을 요청하고, 모델의 변경 사항을 구독하는 UIKit 예제입니다.
 
+## 최소 버전
+
+iOS 18.5 이상 (Xcode 앱 타깃의 배포 대상)
+
 ## Model–View–ViewModel 패턴
 
 Model은 데이터를 담고, ViewModel은 화면에 필요한 상태와 상태 변경 동작을 제공합니다. View는 사용자 입력을 ViewModel에 전달하고 그 결과를 구독합니다. 이 예제에서는 직접 구현한 `Observable<T>`가 구독을 연결합니다.

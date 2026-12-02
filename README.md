@@ -26,6 +26,7 @@ Swift, UIKit, SwiftUI를 중심으로 iOS 기능과 설계 패턴을 살펴보�
 | `swiftui-coordinator-pattern` | SwiftUI에서 상세 화면과 모달 흐름을 Coordinator로 관리하는 예제 | [README](swiftui-coordinator-pattern/swiftui-coordinator-pattern/README.md) |
 | `swiftui-custom-popup` | 상태 바인딩과 오버레이로 표시하고 닫는 SwiftUI 팝업 | [README](swiftui-custom-popup/swiftui-custom-popup/README.md) |
 | `swiftui-foundatioin-models-framework` | Foundation Models로 위시리스트를 생성하고 응답을 스트리밍하는 예제 | [README](swiftui-foundatioin-models-framework/swiftui-foundatioin-models-framework/README.md) |
+| `swiftui-hold-to-confirm-button` | 버튼을 일정 시간 눌러 작업을 확인하고 진행률과 완료 상태를 표시하는 예제 | [README](swiftui-hold-to-confirm-button/swiftui-hold-to-confirm-button/README.md) |
 | `swiftui-horizontal_calendar` | 날짜를 선택하고 좌우로 주간 페이지를 넘기는 캘린더 | [README](swiftui-horizontal_calendar/swiftui-horizontal_calendar/README.md) |
 | `swiftui-image-viewer` | 이미지 그리드에서 전체 화면 페이징과 핀치 확대를 제공하는 뷰어 | [README](swiftui-image-viewer/swiftui-image-viewer/README.md) |
 | `swiftui-liquid-glass` | 목록, 탭 바와 확장 메뉴에 Liquid Glass를 적용한 예제 | [README](swiftui-liquid-glass/swiftui-liquid-glass/README.md) |

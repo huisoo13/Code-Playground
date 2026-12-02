@@ -2,6 +2,12 @@
 
 UIKit 앱에서 React Native 화면을 열고 Swift와 TypeScript 사이에서 초기 데이터, Promise 결과, 이벤트를 주고받는 iOS 예제입니다.
 
+## 최소 버전
+
+- **iOS** 18.5 이상 (Xcode 앱 타깃의 배포 대상)
+- **Node.js** 18 이상
+- **Ruby** 2.6.10 이상
+
 ## 구성
 
 - **화면 열기** — `Open React Native`를 누르면 `RCTReactNativeFactory`가 React Native 화면을 만들고 `userID`와 `token` 예제 값을 초기 props로 전달합니다.
@@ -10,7 +16,7 @@ UIKit 앱에서 React Native 화면을 열고 Swift와 TypeScript 사이에서 �
 
 ## 실행하기
 
-1. `swift-react-native` 디렉터리에서 Node.js 18 이상으로 `npm ci`를 실행하고 `bundle install`로 Ruby 의존성을 설치합니다.
+1. `swift-react-native` 디렉터리에서 `npm ci`를 실행하고 `bundle install`로 Ruby 의존성을 설치합니다.
 2. `ios` 디렉터리에서 `bundle exec pod install`을 실행합니다.
 3. `swift-react-native` 디렉터리에서 `npm start`로 Metro를 시작하고, Xcode에서 `ios/swift-react-native.xcworkspace`를 열어 Debug 구성을 실행합니다.
 4. 앱에서 `Open React Native`를 누르고 타이머와 데이터 통신 버튼을 실행합니다.

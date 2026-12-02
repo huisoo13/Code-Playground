@@ -2,6 +2,10 @@
 
 `NWPathMonitor`로 기기의 네트워크 경로와 연결 방식을 관찰하는 UIKit 예제입니다.
 
+## 최소 버전
+
+iOS 18.5 이상 (Xcode 앱 타깃의 배포 대상)
+
 ## Observer 패턴
 
 관찰 대상의 상태가 바뀔 때 등록된 관찰자에게 변경을 알리는 패턴입니다. 이 예제에서는 `NWPathMonitor`가 경로 변경을 감지해 `pathUpdateHandler`로 전달하므로 앱에서 연결 상태를 반복 조회할 필요가 없습니다.

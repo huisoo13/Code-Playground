@@ -2,6 +2,10 @@
 
 CocoaPods와 Swift Package Manager(SPM)에서 동일한 프레임워크가 링크될 때 중복 링크를 줄이는 `Podfile` 예제입니다.
 
+## 최소 버전
+
+iOS 15.0 이상 (예제 `Podfile`의 `platform :ios` 설정)
+
 ## 구성
 
 - **대상 선택** — `post_install` 훅에서 지정한 앱 타깃의 `Pods-<타깃 이름>` 설정을 찾습니다.
