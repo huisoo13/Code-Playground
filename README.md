@@ -22,6 +22,7 @@ Swift, UIKit, SwiftUI를 중심으로 iOS 기능과 설계 패턴을 살펴보�
 | `swift-text-field-character-limit` | UITextField의 글자 수 제한과 초과 피드백을 비교하는 예제 | [README](swift-text-field-character-limit/swift-text-field-character-limit/README.md) |
 | `swift-universal-link` | Universal Link를 받아 URL에서 앱 내부 목적지를 파싱하는 예제 | [README](swift-universal-link/swift-universal-link/README.md) |
 | `swiftui-animated-launch-screen` | 온보딩 상태에 따라 다른 로고 애니메이션을 표시하는 시작 화면 | [README](swiftui-animated-launch-screen/swiftui-animated-launch-screen/README.md) |
+| `swiftui-border-beam-effect` | 입력 카드와 버튼의 테두리를 따라 다채로운 빛이 움직이는 SwiftUI 예제 | [README](swiftui-border-beam-effect/swiftui-border-beam-effect/README.md) |
 | `swiftui-chat-view` | 입력창의 텍스트가 말풍선으로 이동하는 채팅 화면 | [README](swiftui-chat-view/swiftui-chat-view/README.md) |
 | `swiftui-coordinator-pattern` | SwiftUI에서 상세 화면과 모달 흐름을 Coordinator로 관리하는 예제 | [README](swiftui-coordinator-pattern/swiftui-coordinator-pattern/README.md) |
 | `swiftui-custom-popup` | 상태 바인딩과 오버레이로 표시하고 닫는 SwiftUI 팝업 | [README](swiftui-custom-popup/swiftui-custom-popup/README.md) |
