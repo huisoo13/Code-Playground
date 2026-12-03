@@ -6,6 +6,12 @@
 
 iOS 18.6 이상 (Xcode 앱 타깃의 배포 대상)
 
+## 시연 영상
+
+첫 실행에서는 로고가 온보딩 화면으로 이어지고, 온보딩 완료 상태에서는 로고가 확대되며 메인 화면이 나타납니다.
+
+![첫 실행과 온보딩 완료 상태의 시작 화면 전환](../demo.gif)
+
 ## 구성
 
 - **시스템 시작 화면** — `Info.plist`의 `UILaunchScreen` 설정이 시작 이미지와 배경색을 지정합니다.
@@ -27,3 +33,7 @@ Xcode에서 `swiftui-animated-launch-screen.xcodeproj`를 열어 실행합니다
 ## 사용 기술
 
 SwiftUI의 `fullScreenCover`, `AnyLayout`, 이미지 마스크 및 `AppStorage`, AuthenticationServices
+
+## 참고 자료
+
+이 예제는 Kavsoft의 SwiftUI 튜토리얼을 참고해 만들었습니다. [Kavsoft YouTube 채널](https://www.youtube.com/@Kavsoft)

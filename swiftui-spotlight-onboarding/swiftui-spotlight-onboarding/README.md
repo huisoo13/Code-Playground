@@ -6,6 +6,12 @@
 
 iOS 27.0 이상 (Xcode 앱 타깃의 배포 대상)
 
+## 시연 영상
+
+알림 버튼, 검색창, 추가 버튼을 순서대로 강조하고 각 단계의 설명을 표시합니다.
+
+![스포트라이트 온보딩 세 단계](../demo.gif)
+
 ## 구성
 
 - **강조 대상 등록** — `highlight` 모디파이어에서 뷰의 위치와 크기, 순서, 제목, 설명 및 마스크 모양을 등록합니다.
@@ -26,3 +32,7 @@ Xcode에서 `swiftui-spotlight-onboarding.xcodeproj`를 열어 실행하고 `Sho
 ## 사용 기술
 
 SwiftUI의 `onGeometryChange`, `fullScreenCover`, `popover` 및 역마스크, Liquid Glass
+
+## 참고 자료
+
+이 예제는 Kavsoft의 SwiftUI 튜토리얼을 참고해 만들었습니다. [Kavsoft YouTube 채널](https://www.youtube.com/@Kavsoft)

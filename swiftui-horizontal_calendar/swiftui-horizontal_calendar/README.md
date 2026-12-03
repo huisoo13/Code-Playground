@@ -6,6 +6,12 @@
 
 iOS 26.5 이상 (Xcode 앱 타깃의 배포 대상)
 
+## 시연 영상
+
+날짜를 선택한 뒤 두 주를 연속해서 넘기며, 선택 표시가 같은 요일을 따라가는 모습을 담았습니다.
+
+![가로 주간 캘린더 날짜 선택과 주간 이동](../demo.gif)
+
 ## 구성
 
 - **주간 페이지** — 선택한 날짜를 기준으로 이전 주, 현재 주, 다음 주를 만들고 한 번에 한 주를 표시합니다.
@@ -27,3 +33,7 @@ Xcode에서 `swiftui-horizontal_calendar.xcodeproj`를 열어 실행합니다. �
 ## 사용 기술
 
 SwiftUI의 `ScrollView`, `ScrollPosition`, `onScrollGeometryChange` 및 `ViewBuilder`, Foundation의 `Calendar`
+
+## 참고 자료
+
+이 예제는 Kavsoft의 SwiftUI 튜토리얼을 참고해 만들었습니다. [Kavsoft YouTube 채널](https://www.youtube.com/@Kavsoft)

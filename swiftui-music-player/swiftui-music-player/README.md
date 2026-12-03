@@ -6,6 +6,12 @@
 
 iOS 26.6 이상 (Xcode 앱 타깃의 배포 대상)
 
+## 시연 영상
+
+미니 플레이어를 탭해 전체 화면으로 펼치고, 아래로 끌어 다시 접는 모습을 담았습니다.
+
+![미니 플레이어 펼치기와 스와이프로 닫기](../demo.gif)
+
 ## 구성
 
 - **미니 플레이어** — 탭 바의 하단 액세서리에 예제 곡 정보와 재생 아이콘을 표시합니다.
@@ -29,3 +35,7 @@ Xcode에서 `swiftui-music-player.xcodeproj`를 열어 실행합니다. 하단 �
 ## 사용 기술
 
 SwiftUI, Liquid Glass, `tabViewBottomAccessory`, `matchedGeometryEffect` 및 `UIGestureRecognizerRepresentable`
+
+## 참고 자료
+
+이 예제는 Kavsoft의 SwiftUI 튜토리얼을 참고해 만들었습니다. [Kavsoft YouTube 채널](https://www.youtube.com/@Kavsoft)

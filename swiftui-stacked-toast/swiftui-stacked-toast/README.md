@@ -6,6 +6,12 @@
 
 iOS 26.5 이상 (Xcode 앱 타깃의 배포 대상)
 
+## 시연 영상
+
+여러 토스트가 화면 하단에 겹쳐 나타났다가 순서대로 사라집니다.
+
+![화면 하단에 쌓인 토스트의 자동 닫기](../demo.gif)
+
 ## 구성
 
 - **스택 배치** — 알림 순서에 따라 크기와 위치를 조정하고 가장 최근 알림을 앞에 배치합니다.
@@ -28,5 +34,7 @@ Xcode에서 `swiftui-stacked-toast.xcodeproj`를 열어 실행합니다. `Add To
 SwiftUI의 `visualEffect`, `MeshGradient`, Liquid Glass 및 Swift Concurrency
 
 ## 참고 자료
+
+이 예제는 Kavsoft의 SwiftUI 튜토리얼을 참고해 만들었습니다. [Kavsoft YouTube 채널](https://www.youtube.com/@Kavsoft)
 
 [원본 예제 영상](https://www.youtube.com/watch?v=4cLWzZ7_0Bk)

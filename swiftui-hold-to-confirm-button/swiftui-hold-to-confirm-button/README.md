@@ -34,3 +34,7 @@ Xcode에서 `swiftui-hold-to-confirm-button.xcodeproj`를 열어 실행합니다
 ## 사용 기술
 
 SwiftUI의 `onLongPressGesture`, `sheet`, `keyframeAnimator`, `sensoryFeedback`, Combine의 `Timer.publish`, Swift Concurrency
+
+## 참고 자료
+
+이 예제는 Kavsoft의 SwiftUI 튜토리얼을 참고해 만들었습니다. [Kavsoft YouTube 채널](https://www.youtube.com/@Kavsoft)

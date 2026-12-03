@@ -6,6 +6,12 @@
 
 iOS 27.0 이상 (Xcode 앱 타깃의 배포 대상)
 
+## 시연 영상
+
+전송 버튼을 누르면 입력창의 텍스트가 메시지 목록의 말풍선으로 이동합니다.
+
+![입력창의 텍스트가 말풍선으로 이동하는 전송 애니메이션](../demo.gif)
+
 ## 구성
 
 - **메시지 목록** — 샘플 메시지를 세로 목록으로 표시하고 초기 스크롤 기준점을 하단에 맞춥니다.
@@ -28,3 +34,7 @@ Xcode에서 `swiftui-chat-view.xcodeproj`를 열어 실행합니다. 짧은 메�
 ## 사용 기술
 
 SwiftUI, Liquid Glass, `matchedGeometryEffect` 및 `keyframeAnimator`
+
+## 참고 자료
+
+이 예제는 Kavsoft의 SwiftUI 튜토리얼을 참고해 만들었습니다. [Kavsoft YouTube 채널](https://www.youtube.com/@Kavsoft)
